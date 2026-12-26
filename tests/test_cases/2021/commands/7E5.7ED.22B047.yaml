@@ -1,0 +1,9 @@
+# Synthetic decoder checks for MG5 EV. The year selects the definition.
+command_id: 7E5.7ED.22B047
+test_cases:
+- expected_values:
+    MG5_EV_HVBAT_ERR: 129
+  response: 7ED0462B04781
+- expected_values:
+    MG5_EV_HVBAT_ERR: 255
+  response: 7ED0462B047FF

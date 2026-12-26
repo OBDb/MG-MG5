@@ -8,6 +8,37 @@
   "signals": [
     {"id": "MG5_GWM_STATUS", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Vehicle gateway status"}
   ]},
+{ "hdr": "724", "rax": "72C", "dbg": true, "cmd": {"22": "B001"}, "freq": 180, "filter": { "from": 2020, "to": 2023 },
+  "signals": [
+    {"id": "MG5_EV_TP_FL", "path": "Tires", "fmt": {           "len": 8, "max": 1020, "mul": 4, "unit": "kilopascal" }, "name": "EV Pressure, FL"},
+    {"id": "MG5_EV_TP_FR", "path": "Tires", "fmt": {"bix": 8,  "len": 8, "max": 1020, "mul": 4, "unit": "kilopascal" }, "name": "EV Pressure, FR"},
+    {"id": "MG5_EV_TP_RR", "path": "Tires", "fmt": {"bix": 16, "len": 8, "max": 1020, "mul": 4, "unit": "kilopascal" }, "name": "EV Pressure, RR"},
+    {"id": "MG5_EV_TP_RL", "path": "Tires", "fmt": {"bix": 24, "len": 8, "max": 1020, "mul": 4, "unit": "kilopascal" }, "name": "EV Pressure, RL"}
+  ]},
+{ "hdr": "750", "rax": "758", "dbg": true, "cmd": {"22": "B001"}, "freq": 180, "filter": { "from": 2020, "to": 2023 },
+  "signals": [
+    {"id": "MG5_EV_CABIN_SET_T", "path": "Climate", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "celsius" }, "name": "EV Cabin setpoint"}
+  ]},
+{ "hdr": "750", "rax": "758", "dbg": true, "cmd": {"22": "E013"}, "freq": 180, "filter": { "from": 2020, "to": 2023 },
+  "signals": [
+    {"id": "MG5_EV_FACE_T", "path": "Climate", "fmt": { "len": 16, "max": 6523.5, "min": -30, "div": 10, "add": -30, "unit": "celsius" }, "name": "EV Face outlet temperature"}
+  ]},
+{ "hdr": "750", "rax": "758", "dbg": true, "cmd": {"22": "E01B"}, "freq": 180, "filter": { "from": 2020, "to": 2023 },
+  "signals": [
+    {"id": "MG5_EV_AMB_T", "path": "Climate", "fmt": { "len": 16, "max": 6513.5, "min": -40, "div": 10, "add": -40, "unit": "celsius" }, "name": "EV Ambient temperature"}
+  ]},
+{ "hdr": "750", "rax": "758", "dbg": true, "cmd": {"22": "E01C"}, "freq": 180, "filter": { "from": 2020, "to": 2023 },
+  "signals": [
+    {"id": "MG5_EV_HVAC_T", "path": "Climate", "fmt": { "len": 16, "max": 6513.5, "min": -40, "div": 10, "add": -40, "unit": "celsius" }, "name": "EV HVAC temperature proxy"}
+  ]},
+{ "hdr": "785", "rax": "78D", "dbg": true, "cmd": {"22": "B025"}, "freq": 180, "filter": { "from": 2020, "to": 2023 },
+  "signals": [
+    {"id": "MG5_EV_DCDC_LOAD", "path": "Electrical", "fmt": { "len": 16, "max": 16383.75, "div": 4, "unit": "percent" }, "name": "EV DC/DC load"}
+  ]},
+{ "hdr": "785", "rax": "78D", "dbg": true, "cmd": {"22": "B026"}, "freq": 180, "filter": { "from": 2020, "to": 2023 },
+  "signals": [
+    {"id": "MG5_EV_DCDC_T", "path": "Electrical", "fmt": { "len": 16, "max": 65495, "min": -40, "add": -40, "unit": "celsius" }, "name": "EV Converter temperature proxy"}
+  ]},
 { "hdr": "7DF", "rax": "7EC", "cmd": {"22": "B001"}, "freq": 180, "dbgfilter": { "to": 2020, "from": 2022 },
   "signals": [
     {"id": "MG5_HVBAT_CMU01_MINVOLT", "path": "Battery.Modules.01", "fmt": {           "len": 16, "max": 10,   "div": 2000, "add": 1,   "unit": "volts"   }, "name": "HV battery module 01 min voltage"},
@@ -263,6 +294,98 @@
 { "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "B423"}, "freq": 1,
   "signals": [
     {"id": "MG5_ATF_T_ECU_10472701_11194479", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature, ECU 10472701 and 11194479"}
+  ]},
+{ "hdr": "7E3", "rax": "7EB", "dbg": true, "cmd": {"22": "0112"}, "freq": 180, "filter": { "from": 2020, "to": 2023 },
+  "signals": [
+    {"id": "MG5_EV_LV_V", "path": "Electrical", "fmt": { "len": 8, "max": 25.5, "div": 10, "unit": "volts" }, "name": "EV 12 V supply, calibration input"}
+  ]},
+{ "hdr": "7E3", "rax": "7EB", "dbg": true, "cmd": {"22": "B120"}, "freq": 180, "filter": { "from": 2020, "to": 2023 },
+  "signals": [
+    {"id": "MG5_EV_BRAKE", "path": "Drivetrain", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "percent" }, "name": "EV Foot brake metric"}
+  ]},
+{ "hdr": "7E3", "rax": "7EB", "dbg": true, "cmd": {"22": "B18C"}, "freq": 180, "filter": { "from": 2020, "to": 2023 },
+  "signals": [
+    {"id": "MG5_EV_IGN_CODE", "path": "Electrical", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "EV Ignition code"}
+  ]},
+{ "hdr": "7E3", "rax": "7EB", "dbg": true, "cmd": {"22": "B309"}, "freq": 180, "filter": { "from": 2020, "to": 2023 },
+  "signals": [
+    {"id": "MG5_EV_MOT_COOLANT_T", "path": "Drivetrain", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "EV Motor coolant temperature"}
+  ]},
+{ "hdr": "7E3", "rax": "7EB", "dbg": true, "cmd": {"22": "B405"}, "freq": 180, "filter": { "from": 2020, "to": 2023 },
+  "signals": [
+    {"id": "MG5_EV_MOT_T", "path": "Drivetrain", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "EV Motor temperature"}
+  ]},
+{ "hdr": "7E3", "rax": "7EB", "dbg": true, "cmd": {"22": "B580"}, "freq": 180, "filter": { "from": 2020, "to": 2023 },
+  "signals": [
+    {"id": "MG5_EV_DCDC_MODE", "path": "Electrical", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "EV Converter mode code"}
+  ]},
+{ "hdr": "7E3", "rax": "7EB", "dbg": true, "cmd": {"22": "B582"}, "freq": 180, "filter": { "from": 2020, "to": 2023 },
+  "signals": [
+    {"id": "MG5_EV_DCDC_IN_V", "path": "Electrical", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "volts" }, "name": "EV Converter input voltage"}
+  ]},
+{ "hdr": "7E3", "rax": "7EB", "dbg": true, "cmd": {"22": "B583"}, "freq": 180, "filter": { "from": 2020, "to": 2023 },
+  "signals": [
+    {"id": "MG5_EV_DCDC_OUT_I", "path": "Electrical", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "amps" }, "name": "EV Converter output current"}
+  ]},
+{ "hdr": "7E3", "rax": "7EB", "dbg": true, "cmd": {"22": "B584"}, "freq": 180, "filter": { "from": 2020, "to": 2023 },
+  "signals": [
+    {"id": "MG5_EV_DCDC_OUT_V", "path": "Electrical", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "volts" }, "name": "EV Converter output voltage"}
+  ]},
+{ "hdr": "7E3", "rax": "7EB", "dbg": true, "cmd": {"22": "B587"}, "freq": 180, "filter": { "from": 2020, "to": 2023 },
+  "signals": [
+    {"id": "MG5_EV_DCDC_VCU_T", "path": "Electrical", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "EV Converter temperature, VCU"}
+  ]},
+{ "hdr": "7E3", "rax": "7EB", "dbg": true, "cmd": {"22": "B703"}, "freq": 180, "filter": { "from": 2020, "to": 2023 },
+  "signals": [
+    {"id": "MG5_EV_HV_FLAG", "path": "Battery", "fmt": {"bix": 7, "len": 1, "max": 1, "unit": "scalar" }, "name": "EV HV contactor proxy bit"}
+  ]},
+{ "hdr": "7E3", "rax": "7EB", "dbg": true, "cmd": {"22": "B705"}, "freq": 180, "filter": { "from": 2020, "to": 2023 },
+  "signals": [
+    {"id": "MG5_EV_HV_V", "path": "Battery", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "volts" }, "name": "EV HV battery voltage, VCU"}
+  ]},
+{ "hdr": "7E3", "rax": "7EB", "dbg": true, "cmd": {"22": "B712"}, "freq": 180, "filter": { "from": 2020, "to": 2023 },
+  "signals": [
+    {"id": "MG5_EV_CHG_LIM", "path": "Battery", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "amps" }, "name": "EV Charging limit proxy"}
+  ]},
+{ "hdr": "7E3", "rax": "7EB", "dbg": true, "cmd": {"22": "B71B"}, "freq": 180, "filter": { "from": 2020, "to": 2023 },
+  "signals": [
+    {"id": "MG5_EV_CHG_FLAG", "path": "Battery", "fmt": {"bix": 7, "len": 1, "max": 1, "unit": "scalar" }, "name": "EV Charger connection bit"}
+  ]},
+{ "hdr": "7E3", "rax": "7EB", "dbg": true, "cmd": {"22": "B900"}, "freq": 180, "filter": { "from": 2020, "to": 2023 },
+  "signals": [
+    {"id": "MG5_EV_GEAR_CODE", "path": "Drivetrain", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "EV Gear selection code"}
+  ]},
+{ "hdr": "7E3", "rax": "7EB", "dbg": true, "cmd": {"22": "BA00"}, "freq": 180, "filter": { "from": 2020, "to": 2023 },
+  "signals": [
+    {"id": "MG5_EV_SPEED", "path": "Movement", "fmt": { "len": 16, "max": 455.35, "min": -200, "div": 100, "add": -200, "unit": "kilometersPerHour" }, "name": "EV Vehicle speed, VCU"}
+  ]},
+{ "hdr": "7E3", "rax": "7EB", "dbg": true, "cmd": {"22": "BA40"}, "freq": 180, "filter": { "from": 2020, "to": 2023 },
+  "signals": [
+    {"id": "MG5_EV_PARK_CODE", "path": "Drivetrain", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "EV Parking brake code"}
+  ]},
+{ "hdr": "7E3", "rax": "7EB", "dbg": true, "cmd": {"22": "BB01"}, "freq": 180, "filter": { "from": 2020, "to": 2023 },
+  "signals": [
+    {"id": "MG5_EV_COOL_REQ", "path": "Climate", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "EV Cooling request code"}
+  ]},
+{ "hdr": "7E3", "rax": "7EB", "dbg": true, "cmd": {"22": "BB91"}, "freq": 180, "filter": { "from": 2020, "to": 2023 },
+  "signals": [
+    {"id": "MG5_EV_FAN_CODE", "path": "Drivetrain", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "EV Radiator fan code"}
+  ]},
+{ "hdr": "7E3", "rax": "7EB", "dbg": true, "cmd": {"22": "E101"}, "freq": 180, "filter": { "from": 2020, "to": 2023 },
+  "signals": [
+    {"id": "MG5_EV_ODO", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "EV Odometer, VCU"}
+  ]},
+{ "hdr": "7E5", "rax": "7ED", "dbg": true, "cmd": {"22": "B047"}, "freq": 180, "filter": { "from": 2020, "to": 2023 },
+  "signals": [
+    {"id": "MG5_EV_HVBAT_ERR", "path": "Battery", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "EV Battery error code"}
+  ]},
+{ "hdr": "7E5", "rax": "7ED", "dbg": true, "cmd": {"22": "B058"}, "freq": 180, "filter": { "from": 2020, "to": 2023 },
+  "signals": [
+    {"id": "MG5_EV_CELL_V_MAX", "path": "Battery", "fmt": { "len": 16, "max": 65.535, "div": 1000, "unit": "volts" }, "name": "EV Cell voltage, maximum"}
+  ]},
+{ "hdr": "7E5", "rax": "7ED", "dbg": true, "cmd": {"22": "B059"}, "freq": 180, "filter": { "from": 2020, "to": 2023 },
+  "signals": [
+    {"id": "MG5_EV_CELL_V_MIN", "path": "Battery", "fmt": { "len": 16, "max": 65.535, "div": 1000, "unit": "volts" }, "name": "EV Cell voltage, minimum"}
   ]}
 ]
 }

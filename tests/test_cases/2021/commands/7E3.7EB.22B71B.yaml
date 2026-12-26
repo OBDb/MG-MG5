@@ -1,0 +1,9 @@
+# Synthetic decoder checks for MG5 EV. The year selects the definition.
+command_id: 7E3.7EB.22B71B
+test_cases:
+- expected_values:
+    MG5_EV_CHG_FLAG: 1
+  response: 7EB0462B71B81
+- expected_values:
+    MG5_EV_CHG_FLAG: 0
+  response: 7EB0462B71BFE

@@ -1,0 +1,9 @@
+# Synthetic decoder checks for MG5 EV. The year selects the definition.
+command_id: 750.758.22E01B
+test_cases:
+- expected_values:
+    MG5_EV_AMB_T: -3.5
+  response: 7580562E01B016D
+- expected_values:
+    MG5_EV_AMB_T: -40
+  response: 7580562E01B0000
