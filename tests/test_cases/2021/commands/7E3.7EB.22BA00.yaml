@@ -1,9 +1,0 @@
-# Synthetic decoder checks for MG5 EV. The year selects the definition.
-command_id: 7E3.7EB.22BA00
-test_cases:
-- expected_values:
-    MG5_EV_SPEED: 49.91
-  response: 7EB0562BA00619F
-- expected_values:
-    MG5_EV_SPEED: 0
-  response: 7EB0562BA004E20

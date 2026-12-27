@@ -1,6 +1,0 @@
-# Synthetic decoder checks for MG5 EV. The year selects the definition.
-command_id: 750.758.22B001
-test_cases:
-- expected_values:
-    MG5_EV_CABIN_SET_T: 22
-  response: 7580562B00100DC

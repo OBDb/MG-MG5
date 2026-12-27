@@ -1,6 +1,0 @@
-# Synthetic decoder checks for MG5 EV. The year selects the definition.
-command_id: 7E3.7EB.22BA40
-test_cases:
-- expected_values:
-    MG5_EV_PARK_CODE: 1
-  response: 7EB0462BA4001

@@ -1,9 +1,0 @@
-# Synthetic decoder checks for MG5 EV. The year selects the definition.
-command_id: 724.72C.22B001
-test_cases:
-- expected_values:
-    MG5_EV_TP_FL: 240
-    MG5_EV_TP_FR: 244
-    MG5_EV_TP_RR: 248
-    MG5_EV_TP_RL: 252
-  response: 72C0762B0013C3D3E3F

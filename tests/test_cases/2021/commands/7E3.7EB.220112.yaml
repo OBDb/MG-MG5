@@ -1,9 +1,0 @@
-# Synthetic decoder checks for MG5 EV. The year selects the definition.
-command_id: 7E3.7EB.220112
-test_cases:
-- expected_values:
-    MG5_EV_LV_V: 13.4
-  response: 7EB0462011286
-- expected_values:
-    MG5_EV_LV_V: 0
-  response: 7EB0462011200

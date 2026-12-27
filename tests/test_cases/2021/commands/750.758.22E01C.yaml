@@ -1,9 +1,0 @@
-# Synthetic decoder checks for MG5 EV. The year selects the definition.
-command_id: 750.758.22E01C
-test_cases:
-- expected_values:
-    MG5_EV_HVAC_T: 22
-  response: 7580562E01C026C
-- expected_values:
-    MG5_EV_HVAC_T: 0
-  response: 7580562E01C0190

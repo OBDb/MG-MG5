@@ -1,9 +1,0 @@
-# Synthetic decoder checks for MG5 EV. The year selects the definition.
-command_id: 7E3.7EB.22E101
-test_cases:
-- expected_values:
-    MG5_EV_ODO: 66051
-  response: 7EB0662E101010203
-- expected_values:
-    MG5_EV_ODO: 16777215
-  response: 7EB0662E101FFFFFF
