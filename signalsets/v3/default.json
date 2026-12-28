@@ -48,7 +48,7 @@
   ]},
 { "hdr": "7DF", "rax": "7EC", "dbg": true, "cmd": {"22": "B003"}, "freq": 180,
   "signals": [
-    {"id": "MG5_EVCC_MAX_CURRENT", "path": "Battery.EVCC", "fmt": { "len": 8, "max": 110.869565, "mul": 0.434782609, "unit": "amps" }, "name": "Max current"}
+    {"id": "MG5_EVCC_MAX_CURRENT", "path": "Battery.EVCC", "fmt": { "len": 8, "max": 110.8696, "mul": 0.434782609, "unit": "amps" }, "name": "Max current"}
   ]},
 { "hdr": "7DF", "rax": "7EC", "dbg": true, "cmd": {"22": "B00F"}, "freq": 4,
   "signals": [
@@ -56,7 +56,7 @@
   ]},
 { "hdr": "7DF", "rax": "7EC", "dbg": true, "cmd": {"22": "B010"}, "freq": 4,
   "signals": [
-    {"id": "MG5_EVCC_VOLTAGE", "path": "Battery.EVCC", "fmt": { "len": 16, "max": 675.618556, "div": 97, "unit": "volts" }, "name": "Voltage"}
+    {"id": "MG5_EVCC_VOLTAGE", "path": "Battery.EVCC", "fmt": { "len": 16, "max": 675.6186, "div": 97, "unit": "volts" }, "name": "Voltage"}
   ]},
 { "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B009"}, "freq": 180, "dbgfilter": { "to": 2020, "from": 2024 },
   "signals": [
